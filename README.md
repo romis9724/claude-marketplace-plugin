@@ -15,7 +15,7 @@ Claude Code **romis** 마켓플레이스 허브.
 ```json
 {
   "extraKnownMarketplaces": {
-    "team-tools": {
+    "romis": {
       "source": {
         "source": "github",
         "repo": "romis9724/claude-marketplace-plugin"
