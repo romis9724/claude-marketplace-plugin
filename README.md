@@ -27,7 +27,7 @@ Claude Code **romis** 마켓플레이스 허브.
 
 ## 팀 등록 방법
 
-새 SI 프로젝트의 `.claude/settings.json`:
+새 프로젝트의 `.claude/settings.json`:
 
 ```json
 {
@@ -40,13 +40,17 @@ Claude Code **romis** 마켓플레이스 허브.
     }
   },
   "enabledPlugins": {
-    "si-project@romis": true
+    "si-project@romis": true,
+    "si-devops@romis": true
   }
 }
 ```
+
+필요한 플러그인만 골라서 활성화해도 됩니다.
 
 또는 수동:
 ```
 /plugin marketplace add romis9724/claude-marketplace-plugin
 /plugin install si-project@romis
+/plugin install si-devops@romis
 ```
