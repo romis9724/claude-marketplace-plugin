@@ -1,6 +1,6 @@
 # claude-marketplace-plugin
 
-Claude Code **team-tools** 마켓플레이스 허브.
+Claude Code **romis** 마켓플레이스 허브.
 
 ## 플러그인 목록
 
@@ -23,7 +23,7 @@ Claude Code **team-tools** 마켓플레이스 허브.
     }
   },
   "enabledPlugins": {
-    "si-project@team-tools": true
+    "si-project@romis": true
   }
 }
 ```
@@ -31,5 +31,5 @@ Claude Code **team-tools** 마켓플레이스 허브.
 또는 수동:
 ```
 /plugin marketplace add romis9724/claude-marketplace-plugin
-/plugin install si-project@team-tools
+/plugin install si-project@romis
 ```
