@@ -12,6 +12,11 @@
       "name": "si-project",
       "source": { "source": "github", "repo": "romis9724/si-project" },
       "description": "AI 에이전트 기반 SI 프로젝트 산출물 생성 플러그인 (7개 스킬, 106개 템플릿)"
+    },
+    {
+      "name": "si-devops",
+      "source": { "source": "github", "repo": "romis9724/si-devops" },
+      "description": "개발 인프라(Bastion·GitLab·Nexus·Jenkins·보안·관측성·앱)를 단계적으로 구축하는 5개 스킬 세트. 한국 SI / 온프레미스 환경 친화."
     }
   ]
 }
